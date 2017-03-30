@@ -1,7 +1,7 @@
 **1. How do I add a movie that I own?**
 Cinema Stock makes it easy to add movies to your inventory. Just tap on the plus in the top left corner while you are on the inventory page and fill in the fields with the information about the movie.
 
-2. **How do I add my friend's contact information?**
+**2. How do I add my friend's contact information?**
 Go to the loaning page and tap the plus in the corner. Then fill in your contact’s information and tap save. Now, you can use this information to help you keep track of who has borrowed your DVDs.
 
 **3. How do I view a movie's details?**
